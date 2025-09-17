@@ -1,0 +1,84 @@
+body { 
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11pt;
+    margin-left: 2em;
+    margin-right: 2em;
+}
+h1 { 
+    color: teal;
+}
+h2 {
+    color: teal;
+}
+
+/* CSS cũ cho các form khác (nếu có) */
+label {
+    float: left;
+    width: 6em;
+    margin-bottom: 0.5em;
+}
+input[type="text"], input[type="email"] {
+    width: 15em;
+    margin-left: 0.5em;    
+    margin-bottom: 0.5em;
+}
+input[type="submit"] {
+    margin-bottom: 0.5em;
+}
+br {
+    clear: both;
+}
+.pad_top {
+    padding-top: 0.25em;
+}
+.margin_left {
+    margin-left: 0.5em;
+}
+table {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+th, td {
+    border: 1px solid black;
+    text-align: left;
+    padding: 0.25em;
+}
+th {
+    background-color: lightgray;
+}
+
+/* Reset CSS cho form container */
+.form-container * {
+    margin: 0;
+    padding: 0;
+    float: none;
+}
+
+/* CSS mới cho form register */
+.form-container {
+    width: 400px;
+    margin-top: 1em;
+}
+
+.form-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.5em;
+}
+
+.form-row label {
+    width: 6em;
+    text-align: right;
+    margin-right: 0.5em;
+    flex-shrink: 0; /* Không cho phép label co lại */
+}
+
+.form-row input[type="text"], 
+.form-row input[type="email"] {
+    width: 15em;
+    flex-shrink: 0;
+}
+
+.form-row input[type="submit"] {
+    margin-left: 6.5em; /* Căn theo width của label + margin */
+}
